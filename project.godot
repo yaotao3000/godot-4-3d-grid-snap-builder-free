@@ -1,0 +1,14 @@
+config_version=5
+
+[application]
+
+config/name="3D Modular 2m Grid-Snapping Builder Starter"
+config/description="Standalone MIT Godot 4.6 starter for 2.0m modular 3D grid snapping, 90-degree piece rotation, raycast placement, and orbit camera."
+run/main_scene="res://scenes/GridBuilder3D.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
